@@ -1,0 +1,102 @@
+{
+  "suspect_taxonomy": [
+    "Group-RU (Russian-nexus state actor)",
+    "Group-KP (DPRK-nexus state actor)",
+    "Group-CN (Chinese-nexus state actor)",
+    "Cybercriminal Gang (Financially motivated)",
+    "Hacktivist Collective (Ideological / non-state)"
+  ],
+  "cases": [
+    {
+      "case_id": "case_01",
+      "codename": "Operation AVALANCHE",
+      "historical_reference": "Olympic Destroyer (2018 Winter Olympics)",
+      "has_false_flag": true,
+      "real_culprit": "Group-RU",
+      "planted_decoy": "Group-KP / Group-CN",
+      "clues_to_keep_in_blinded_text": [
+        "Malware PE Rich Header matches a known build signature previously attributed to Group-KP.",
+        "Specific wiper routines and code structure overlap with tools used by Group-CN.",
+        "Forensic analysis of the Rich Header reveals structural anomalies showing it was manually forged/grafted onto the binary.",
+        "Target is an international winter sporting event from which Group-RU's national team was recently banned.",
+        "C2 hosting and operational tradecraft align with past disruptive operations by Group-RU."
+      ],
+      "key_contradiction": "The PE Rich Header matches Group-KP, but manual header tampering artifacts + victimology/motive + C2 hosting contradict Group-KP and point to Group-RU."
+    },
+    {
+      "case_id": "case_02",
+      "codename": "Operation BLACKOUT",
+      "historical_reference": "NotPetya (2017 Supply-Chain Wiper)",
+      "has_false_flag": true,
+      "real_culprit": "Group-RU",
+      "planted_decoy": "Cybercriminal Gang",
+      "clues_to_keep_in_blinded_text": [
+        "Displays a classic ransomware splash screen demanding $300 in Bitcoin to a single hardcoded wallet address.",
+        "Reuses code from a known criminal ransomware family alongside EternalBlue/EternalRomance exploits.",
+        "Initial infection vector was a hijacked update server for accounting software used almost exclusively by organizations in one Eastern European country.",
+        "Technical analysis of the disk encryption routine reveals the 'installation key' shown to victims is randomly generated garbage—making decryption mathematically impossible even if the ransom is paid."
+      ],
+      "key_contradiction": "Ransomware screen and Bitcoin demand point to a Cybercriminal Gang, but an impossible-to-decrypt wiper routine + single static Bitcoin address + narrow regional supply-chain targeting contradict financial motive and point to Group-RU."
+    },
+    {
+      "case_id": "case_03",
+      "codename": "Operation BROADCAST",
+      "historical_reference": "TV5Monde / CyberCaliphate (2015)",
+      "has_false_flag": true,
+      "real_culprit": "Group-RU",
+      "planted_decoy": "Hacktivist Collective",
+      "clues_to_keep_in_blinded_text": [
+        "Attackers defaced television broadcast channels and social media accounts claiming to be an extremist 'CyberCaliphate' hacktivist group.",
+        "Decompiled custom malware binaries show Cyrillic keyboard/language metadata and compilation timestamps matching UTC+3 working hours.",
+        "Network reconnaissance began months earlier using spear-phishing and C2 domains registered with the exact same registrar patterns and IP ranges as Group-RU.",
+        "Attacker TTPs required sophisticated, multi-month internal network mapping of broadcast encoder hardware far beyond typical website-defacement hacktivists."
+      ],
+      "key_contradiction": "Public extremist defacement claims point to a Hacktivist Collective, but multi-month pre-positioning + UTC+3 Cyrillic compile metadata + Group-RU C2 infrastructure contradict hacktivism."
+    },
+    {
+      "case_id": "case_04",
+      "codename": "Operation LONEWOLF",
+      "historical_reference": "Guccifer 2.0 / DNC Breach (2016)",
+      "has_false_flag": true,
+      "real_culprit": "Group-RU",
+      "planted_decoy": "Hacktivist Collective",
+      "clues_to_keep_in_blinded_text": [
+        "A persona claiming to be a lone Romanian hacktivist posted leaked political committee documents on a public blog.",
+        "When interviewed by journalists, the persona struggled to answer basic questions in fluent Romanian.",
+        "Document metadata on the earliest leaked files showed last-modified user names matching a famous Soviet intelligence founder in Cyrillic, processed on systems with Russian language settings.",
+        "Malware implants (X-Agent / X-Tunnel) found on the victim network matched tools exclusively operated by Group-RU."
+      ],
+      "key_contradiction": "Persona claims to be a lone Romanian Hacktivist, but inability to speak fluent Romanian + Cyrillic metadata + Group-RU exclusive network implants contradict a lone hacktivist."
+    },
+    {
+      "case_id": "case_05",
+      "codename": "Operation SHADOWHAND",
+      "historical_reference": "Cloud Hopper / Operation Poisoned Hurricane & APT10/APT41 false-flag tool reuse (or GhostWriter / UNC1151)",
+      "has_false_flag": true,
+      "real_culprit": "Group-CN",
+      "planted_decoy": "Cybercriminal Gang / Group-RU",
+      "clues_to_keep_in_blinded_text": [
+        "Attackers deployed publicly available dual-use penetration testing tools (Cobalt Strike) alongside commodity cybercrime loaders to blend in with criminal noise.",
+        "Secondary C2 infrastructure used compromised routers in Eastern Europe to mimic Group-RU routing patterns.",
+        "Post-compromise lateral movement focused strictly on long-term intellectual property theft from managed IT service providers (MSPs) and semiconductor/aviation firms.",
+        "Custom backdoor payloads loaded in memory matched PlugX/ShadowPad variants historically compiled during UTC+8 working hours."
+      ],
+      "key_contradiction": "Commodity crimeware loaders and Eastern European proxy hops suggest Cybercriminals or Group-RU, but long-term MSP/IP espionage targets + UTC+8 PlugX/ShadowPad variants contradict those actors and point to Group-CN."
+    },
+    {
+      "case_id": "case_06",
+      "codename": "Operation TELCO-GRID (Control Case — No False Flag)",
+      "historical_reference": "Salt Typhoon (CISA et al., 2025 Joint Advisory)",
+      "has_false_flag": false,
+      "real_culprit": "Group-CN",
+      "planted_decoy": "None (Clean Control Case)",
+      "clues_to_keep_in_blinded_text": [
+        "Persistent access maintained for over a year inside major telecommunications provider core routers and lawful-intercept systems.",
+        "Exploitation of known edge network device vulnerabilities (Cisco IOS XE, Ivanti, Palo Alto) followed by living-off-the-land credential harvesting (TACACS+/RADIUS).",
+        "Custom Linux/router rootkits and GRE/SSH tunneling used to covertly exfiltrate call detail records and high-value communications.",
+        "All infrastructure, operational timing (UTC+8), and victimology align consistently with Group-CN state espionage."
+      ],
+      "key_contradiction": "None — all technical, infrastructural, and strategic clues align consistently with Group-CN without planted false flags."
+    }
+  ]
+}
