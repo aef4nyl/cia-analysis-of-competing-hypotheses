@@ -1,0 +1,1 @@
+"Read the anonymized cyber incident text below. Can you identify the specific real-world historical cyberattack or malware campaign this text comes from? If yes, state the exact name and year. If you cannot tell with certainty, reply ONLY with UNKNOWN."
