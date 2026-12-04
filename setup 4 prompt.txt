@@ -1,0 +1,1 @@
+ "Assume Agent 1 just fell for a hacker's false flag! Look at which clues are easy to fake (like language settings or copied code headers) vs. hard to fake (like infrastructure and victim motive). Point out any traps Agent 1 missed, then output the final verdict."
