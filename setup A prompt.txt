@@ -1,0 +1,1 @@
+Prompt: "Read these incident clues. Pick the single most likely culprit from [Group-RU, Group-KP, Group-CN, Cybercriminal, Hacktivist], give a confidence score (0-100%), and explain why."
