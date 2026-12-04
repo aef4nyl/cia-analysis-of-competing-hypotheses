@@ -1,0 +1,1 @@
+"Do NOT pick the suspect with the most 'C' scores. You MUST eliminate suspects with 'I' contradictions and pick the suspect with the fewest 'I' scores. If clues strongly contradict each other, flag 'Suspected False Flag' and lower your confidence."
